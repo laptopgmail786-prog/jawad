@@ -1,0 +1,6 @@
+{
+  "name": "Campus Complaint Management System",
+  "description": "University Campus Complaint Management System built with PHP, MySQL, HTML5, CSS3, and Vanilla JavaScript for XAMPP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
